@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/30348839/README.1.md)# 🌐 Enterprise Multi-Site Hybrid Network Architecture
+# 🌐 Enterprise Multi-Site Hybrid Network Architecture
 
 ![Network Topology](https://img.shields.io/badge/Topology-Multi--Site_Hybrid_LAN%2FWAN-003366?style=for-the-badge&logo=cisco)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Simulator-Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco)
