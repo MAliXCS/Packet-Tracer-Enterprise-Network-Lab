@@ -214,13 +214,13 @@ write memory
 | **`PC1`** (`195.1.1.4`) | Wireless | `2.1.1.2` | Telnet (TCP 23) | **Denied** (`Connection timed out`) | ✅ **PASS** |
 
 ---
+**By Muhammad Ali Mobeen**
 
 ## 📂 Repository Contents
 
-* `Enterprise_Hybrid_Network_Full_Documentation.docx`: Complete offline Microsoft Word reference document.
-* `topology.pkt`: Cisco Packet Tracer topology file *(if uploaded to repo)*.
-* `README.md`: Master reference manual.
-
+* `Packet-Tracer-Enterprise-Network-Lab`: Complete offline PDF.
+* `topology.pkt`: Cisco Packet Tracer topology file *(Lab 4.pkt)*.
+* `Network-Lab`: ScreenShot.
 ---
 
 ## 📜 License
