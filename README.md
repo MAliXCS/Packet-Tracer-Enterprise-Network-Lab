@@ -218,9 +218,9 @@ write memory
 
 ## 📂 Repository Contents
 
-* `Packet-Tracer-Enterprise-Network-Lab`: Complete offline PDF.
+* `Packet-Tracer-Enterprise-Network-Lab`: PDF of Network Lab.
 * `topology.pkt`: Cisco Packet Tracer topology file *(Lab 4.pkt)*.
-* `Network-Lab`: ScreenShot.
+* `Network-Lab`: ScreenShot
 ---
 
 ## 📜 License
